@@ -60,6 +60,7 @@
 
 ## ✨ Funciones de Sabrina
 
+* 🗣️ NUEVO Creación de stickers con sonido.
 * 🎨 Creación de stickers (imágenes y videos)
 * 🎵 Descarga de música MP3
 * 👑 Administración de grupos
