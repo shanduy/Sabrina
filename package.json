@@ -1,7 +1,7 @@
 {
   "name": "sabrina",
-  "version": "3.0.0",
-  "description": "SabrinaBot - Bot de WhatsApp con baileys-antiban",
+  "version": "3.3.0",
+  "description": "sabrina - Bot de WhatsApp",
   "main": "sabrina.js",
   "scripts": {
     "start": "node sabrina.js"
@@ -10,12 +10,9 @@
     "@google/genai": "^1.0.0",
     "@whiskeysockets/baileys": "^7.0.0-rc14",
     "axios": "^1.20.0",
-    "cfonts": "^3.3.1",
-    "ffmpeg-static": "^5.3.0",
     "figlet": "^1.11.4",
     "fluent-ffmpeg": "^2.1.3",
     "gradient-string": "^3.0.0",
-    "node-edge-tts": "^1.2.10",
     "node-webpmux": "^3.2.1",
     "pino": "^10.3.1",
     "qrcode": "^1.5.4",
@@ -23,8 +20,5 @@
   },
   "engines": {
     "node": ">=18.0.0"
-  },
-  "devDependencies": {
-    "javascript-obfuscator": "^5.6.0"
   }
 }
