@@ -1,7 +1,7 @@
 {
   "name": "sabrina",
-  "version": "3.3.0",
-  "description": "sabrina - Bot de WhatsApp",
+  "version": "3.3",
+  "description": "sabrina - bot de WhatsApp",
   "main": "sabrina.js",
   "scripts": {
     "start": "node sabrina.js"
@@ -10,6 +10,7 @@
     "@google/genai": "^1.0.0",
     "@whiskeysockets/baileys": "^7.0.0-rc14",
     "axios": "^1.20.0",
+    "baileys-antiban": "github:kobie3717/baileys-antiban",
     "figlet": "^1.11.4",
     "fluent-ffmpeg": "^2.1.3",
     "gradient-string": "^3.0.0",
